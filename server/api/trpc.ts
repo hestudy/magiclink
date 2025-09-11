@@ -3,10 +3,10 @@ import { type CreateNextContextOptions } from '@trpc/server/adapters/next'
 import superjson from 'superjson'
 import { ZodError } from 'zod'
 
-export const createTRPCContext = (opts: CreateNextContextOptions) => {
+export const createTRPCContext = (opts?: CreateNextContextOptions) => {
   return {
-    req: opts.req,
-    res: opts.res,
+    req: opts?.req,
+    res: opts?.res,
   }
 }
 
