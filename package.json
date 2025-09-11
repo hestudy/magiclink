@@ -3,7 +3,13 @@
   "version": "1.0.0",
   "description": "AI-powered bookmark management application",
   "private": true,
-  "keywords": ["bookmark", "ai", "next.js", "typescript", "trpc"],
+  "keywords": [
+    "bookmark",
+    "ai",
+    "next.js",
+    "typescript",
+    "trpc"
+  ],
   "author": "MagicLink Team",
   "license": "MIT",
   "scripts": {
@@ -23,8 +29,8 @@
   },
   "devDependencies": {
     "@changesets/cli": "^2.27.1",
-    "@typescript-eslint/eslint-plugin": "^7.4.0",
-    "@typescript-eslint/parser": "^7.4.0",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
     "eslint": "^8.57.0",
     "prettier": "^3.2.5",
     "turbo": "^1.13.2",
